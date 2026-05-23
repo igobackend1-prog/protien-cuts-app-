@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "Protein Cut",
+    "slug": "protein-cut",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "proteincut",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#1B7A48",
+      "resizeMode": "contain"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "in.proteincut.app",
+      "buildNumber": "1"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#1B7A48"
+      },
+      "package": "in.proteincut.app",
+      "versionCode": 1,
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "RECEIVE_BOOT_COMPLETED",
+        "VIBRATE",
+        "INTERNET"
+      ]
+    },
+    "plugins": [
+      "expo-notifications",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Protein Cut to access your location for delivery."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "protein-cut-igo"
+      }
+    }
+  }
+}
